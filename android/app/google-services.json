@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "951985543071",
+    "project_id": "thepatashala-cadad",
+    "storage_bucket": "thepatashala-cadad.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:951985543071:android:df7d206542c0bd30b60faa",
+        "android_client_info": {
+          "package_name": "com.example.untitled"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAljcVN_cdmoYfRnM_FWHhK36oytTpeoBA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
